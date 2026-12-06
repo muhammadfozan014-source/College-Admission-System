@@ -1,0 +1,33 @@
+@model List<ITMCollege.Models.Facility>
+@{
+    ViewBag.Title = "Facilities";
+}
+
+<section class="page-header">
+    <h1>College Facilities</h1>
+</section>
+
+<section class="facilities">
+    <div class="container">
+        <h2>Our Facilities</h2>
+        @if (Model != null && Model.Count > 0)
+        {
+            <div class="facilities-grid">
+                @foreach (var facility in Model)
+                {
+                    <div class="facility-card">
+                        <h3>@facility.FacilityName</h3>
+                        <p>@facility.Description</p>
+                        <p><strong>Capacity:</strong> @facility.Capacity persons</p>
+                        <p><strong>Incharge:</strong> @facility.InchargePersonName</p>
+                        <p><strong>Contact:</strong> @facility.InchargePhone</p>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <p>No facilities available.</p>
+        }
+    </div>
+</section>

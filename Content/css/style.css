@@ -1,0 +1,421 @@
+/* =============================================
+   ITM College - Global Styles
+   ============================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* =============================================
+   Typography & Utilities
+   ============================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 1rem;
+  color: #1a5490;
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+a {
+  color: #1a5490;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0d3d6f;
+}
+
+/* =============================================
+   Container & Layout
+   ============================================= */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =============================================
+   Header & Navigation
+   ============================================= */
+
+header {
+  background-color: #1a5490;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  padding: 1rem 0;
+}
+
+.navbar-brand h1 {
+  color: white;
+  margin-bottom: 0;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.nav-menu a {
+  color: white;
+  font-weight: 500;
+  transition: opacity 0.3s ease;
+}
+
+.nav-menu a:hover {
+  opacity: 0.8;
+  color: #ffdd57;
+}
+
+/* =============================================
+   Hero Section
+   ============================================= */
+
+.hero {
+  background: linear-gradient(135deg, #1a5490 0%, #0d3d6f 100%);
+  color: white;
+  padding: 6rem 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #ffdd57;
+  color: #1a5490;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: scale(1.05);
+}
+
+/* =============================================
+   Sections
+   ============================================= */
+
+section {
+  padding: 3rem 0;
+}
+
+.page-header {
+  background-color: #f0f0f0;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 3px solid #1a5490;
+}
+
+.page-header h1 {
+  margin-bottom: 0;
+}
+
+/* =============================================
+   Cards & Grids
+   ============================================= */
+
+.events-grid,
+.achievements-grid,
+.departments-grid,
+.facilities-grid,
+.faculty-grid,
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.event-card,
+.achievement-card,
+.department-card,
+.facility-card,
+.contact-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover,
+.achievement-card:hover,
+.department-card:hover,
+.facility-card:hover,
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.event-card h3,
+.achievement-card h3,
+.department-card h3,
+.facility-card h3 {
+  color: #1a5490;
+}
+
+.category {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* =============================================
+   Tables
+   ============================================= */
+
+.courses-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.courses-table th {
+  background-color: #1a5490;
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.courses-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.courses-table tr:hover {
+  background-color: #f0f0f0;
+}
+
+/* =============================================
+   Forms
+   ============================================= */
+
+.feedback-form,
+.registration-form,
+.admission-form,
+.login-form,
+.status-check {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #1a5490;
+  font-weight: 600;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #1a5490;
+  box-shadow: 0 0 5px rgba(26, 84, 144, 0.3);
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  border-radius: 4px;
+  margin-bottom: 2rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: #1a5490;
+  font-weight: 600;
+}
+
+/* =============================================
+   Buttons
+   ============================================= */
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #1a5490;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0d3d6f;
+}
+
+.btn-primary {
+  background-color: #1a5490;
+}
+
+.btn-primary:hover {
+  background-color: #0d3d6f;
+}
+
+/* =============================================
+   Alerts
+   ============================================= */
+
+.alert {
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* =============================================
+   Footer
+   ============================================= */
+
+footer {
+  background-color: #1a5490;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+/* =============================================
+   Login Container
+   ============================================= */
+
+.login-container {
+  max-width: 400px;
+}
+
+/* =============================================
+   Responsive Design
+   ============================================= */
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .nav-menu {
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .events-grid,
+  .achievements-grid,
+  .departments-grid,
+  .facilities-grid,
+  .faculty-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .courses-table {
+    font-size: 0.9rem;
+  }
+
+  .courses-table th,
+  .courses-table td {
+    padding: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .navbar-brand h1 {
+    font-size: 1.5rem;
+  }
+
+  .nav-menu {
+    gap: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    padding: 3rem 1rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}

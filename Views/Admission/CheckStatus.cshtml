@@ -1,0 +1,24 @@
+@{
+    ViewBag.Title = "Check Admission Status";
+}
+
+<section class="page-header">
+    <h1>Check Your Admission Status</h1>
+</section>
+
+<section class="status-check">
+    <div class="container">
+        @if (!string.IsNullOrEmpty(ViewBag.Error))
+        {
+            <div class="alert alert-error">@ViewBag.Error</div>
+        }
+
+        <form method="post" action="@Url.Action("CheckStatus", "Admission")">
+            <div class="form-group">
+                <label for="registrationNumber">Registration Number:</label>
+                <input type="text" id="registrationNumber" name="registrationNumber" class="form-control" placeholder="e.g., ITM20240001" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Check Status</button>
+        </form>
+    </div>
+</section>

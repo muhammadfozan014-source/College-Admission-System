@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <configProtectedData>
+    <providers>
+      <add name="MyProvider" type="System.Configuration.RsaProtectedConfigurationProvider" />
+    </providers>
+  </configProtectedData>
+
+  <appSettings>
+    <add key="CollegeName" value="ITM College" />
+    <add key="CollegeEmail" value="admin@itmcollege.com" />
+    <add key="CollegePhone" value="7314-234567" />
+    <add key="MaxFileUploadSize" value="5242880" />
+  </appSettings>
+
+  <connectionStrings>
+    <!-- Change YOUR_SERVER to your actual SQL Server instance -->
+    <add name="DefaultConnection" 
+         connectionString="Server=YOUR_SERVER;Database=ITMCollegeDB;Integrated Security=true;" 
+         providerName="System.Data.SqlClient" />
+  </connectionStrings>
+
+  <system.web>
+    <authentication mode="Forms">
+      <forms loginUrl="~/Admin/Login" timeout="30" />
+    </authentication>
+    <httpRuntime targetFramework="4.5" maxRequestLength="5242880" />
+    <compilation debug="true" targetFramework="4.5" />
+    <httpCookies httpOnlyCookies="true" />
+  </system.web>
+
+  <runtime>
+    <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+      <dependentAssembly>
+        <assemblyIdentity name="System.Web.Mvc" publicKeyToken="31bf3856ad364e35" />
+        <bindingRedirect oldVersion="0.0.0.0-5.2.7.0" newVersion="5.2.7.0" />
+      </dependentAssembly>
+    </assemblyBinding>
+  </runtime>
+</configuration>

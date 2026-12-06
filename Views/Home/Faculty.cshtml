@@ -1,0 +1,29 @@
+@{
+    ViewBag.Title = "Faculty";
+}
+
+<section class="page-header">
+    <h1>Faculty Members</h1>
+</section>
+
+<section class="faculty">
+    <div class="container">
+        <h2>Our Faculty</h2>
+        @if (Model != null && Model.Count > 0)
+        {
+            <div class="faculty-grid">
+                @foreach (var dept in Model)
+                {
+                    <div class="faculty-department">
+                        <h3>@dept.DepartmentName</h3>
+                        <a href="@Url.Action("DepartmentDetails", "Home", new { id = dept.DepartmentID })" class="btn">View Faculty</a>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <p>No faculty information available.</p>
+        }
+    </div>
+</section>

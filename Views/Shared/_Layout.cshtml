@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title - ITM College</title>
+    <link rel="stylesheet" href="~/Content/css/style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-brand">
+                    <h1>ITM College</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="@Url.Action("Index", "Home")">HOME</a></li>
+                    <li><a href="@Url.Action("Courses", "Home")">COURSES</a></li>
+                    <li><a href="@Url.Action("Register", "Student")">STUDENT REGISTRATION</a></li>
+                    <li><a href="@Url.Action("Departments", "Home")">DEPARTMENTS</a></li>
+                    <li><a href="@Url.Action("Faculty", "Home")">FACULTY</a></li>
+                    <li><a href="@Url.Action("Facilities", "Home")">FACILITIES</a></li>
+                    <li><a href="@Url.Action("DownloadForm", "Admission")">ONLINE ADMISSION</a></li>
+                    <li><a href="@Url.Action("ContactUs", "Home")">CONTACT US</a></li>
+                    <li><a href="@Url.Action("Feedback", "Home")">FEEDBACK</a></li>
+                    <li><a href="@Url.Action("Login", "Admin")">ADMIN LOGIN</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 ITM College. All rights reserved.</p>
+            <p>Contact: contact@itmcollege.com | Phone: 7314-234567</p>
+        </div>
+    </footer>
+
+    <script src="~/Content/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+@model ITMCollege.Models.Admission
+@{
+    ViewBag.Title = "Online Admission";
+}
+
+<section class="page-header">
+    <h1>Online Admission Form</h1>
+</section>
+
+<section class="admission-form">
+    <div class="container">
+        @if (!string.IsNullOrEmpty(ViewBag.Error))
+        {
+            <div class="alert alert-error">@ViewBag.Error</div>
+        }
+
+        <form method="post" action="@Url.Action("Online", "Admission")">
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <div class="form-group">
+                    <label for="studentName">Full Name:</label>
+                    <input type="text" id="studentName" name="studentName" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="fatherName">Father's Name:</label>
+                    <input type="text" id="fatherName" name="fatherName" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="motherName">Mother's Name:</label>
+                    <input type="text" id="motherName" name="motherName" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="dateOfBirth">Date of Birth:</label>
+                    <input type="date" id="dateOfBirth" name="dateOfBirth" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender" class="form-control" required>
+                        <option value="">-- Select Gender --</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Address Information</legend>
+                
+                <div class="form-group">
+                    <label for="residentialAddress">Residential Address:</label>
+                    <textarea id="residentialAddress" name="residentialAddress" class="form-control" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="permanentAddress">Permanent Address:</label>
+                    <textarea id="permanentAddress" name="permanentAddress" class="form-control" rows="3" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+                
+                <div class="form-group">
+                    <label for="stream">Stream/Field:</label>
+                    <input type="text" id="stream" name="stream" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="field">Specialization:</label>
+                    <input type="text" id="field" name="field" class="form-control" required />
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Information</legend>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" class="form-control" required />
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Submit Application</button>
+        </form>
+    </div>
+</section>

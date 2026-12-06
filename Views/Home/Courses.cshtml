@@ -1,0 +1,44 @@
+@model List<ITMCollege.Models.Course>
+@{
+    ViewBag.Title = "Courses";
+}
+
+<section class="page-header">
+    <h1>Our Courses</h1>
+</section>
+
+<section class="courses">
+    <div class="container">
+        <h2>Available Courses</h2>
+        @if (Model != null && Model.Count > 0)
+        {
+            <table class="courses-table">
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Course Code</th>
+                        <th>Duration</th>
+                        <th>Fees</th>
+                        <th>Eligibility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var course in Model)
+                    {
+                        <tr>
+                            <td>@course.CourseName</td>
+                            <td>@course.CourseCode</td>
+                            <td>@course.Duration months</td>
+                            <td>₹ @course.Fees</td>
+                            <td>@course.Eligibility</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p>No courses available.</p>
+        }
+    </div>
+</section>

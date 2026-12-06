@@ -1,0 +1,28 @@
+@model List<ITMCollege.Models.ContactInfo>
+@{
+    ViewBag.Title = "Contact Us";
+}
+
+<section class="page-header">
+    <h1>Contact Us</h1>
+</section>
+
+<section class="contact">
+    <div class="container">
+        <h2>Get In Touch</h2>
+        @if (Model != null && Model.Count > 0)
+        {
+            <div class="contact-grid">
+                @foreach (var contact in Model)
+                {
+                    <div class="contact-card">
+                        <h3>@contact.BranchName</h3>
+                        <p><strong>Address:</strong> @contact.Address, @contact.City</p>
+                        <p><strong>Phone:</strong> @contact.Phone</p>
+                        <p><strong>Email:</strong> @contact.Email</p>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+</section>
